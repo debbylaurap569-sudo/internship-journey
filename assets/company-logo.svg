@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220" role="img" aria-labelledby="title desc">
+<title id="title">PT Megayasa Teknologi Indonesia</title>
+<desc id="desc">Logo identitas bergaya monogram MTI dengan garis gelombang komunikasi.</desc>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#153b55"/><stop offset="1" stop-color="#147d83"/></linearGradient></defs>
+<rect x="7" y="7" width="206" height="206" rx="48" fill="url(#g)"/>
+<path d="M42 70h136M42 150h136" stroke="#e9c77b" stroke-width="5" stroke-linecap="round" opacity=".9"/>
+<path d="M48 133V86h18l24 30 24-30h18v47h-18v-21l-24 28-24-28v21z" fill="#fff"/>
+<path d="M142 86h31v14h-9v33h-14v-33h-8z" fill="#fff"/>
+<path d="M42 164c18-12 33-12 51 0s33 12 51 0 25-12 34-6" fill="none" stroke="#e9c77b" stroke-width="4" stroke-linecap="round"/>
+</svg>

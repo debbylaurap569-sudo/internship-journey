@@ -1,0 +1,628 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Internship Journey PT Megayasa Teknologi Indonesia">
+  <title>Internship Journey | Megayasa</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <header class="site-header" id="top">
+
+    <a href="#home" class="brand">
+      <img class="brand-logo" src="assets/mtech-logo.png" alt="M-Tech Logo"
+        onerror="this.hidden=true;this.nextElementSibling.hidden=false">
+
+      <span class="logo-fallback" hidden>
+        <b><i>M</i>-Tech</b>
+      </span>
+
+      <span class="brand-text">
+        <strong>MEGAYASA</strong>
+        <small>INTERNSHIP JOURNEY</small>
+      </span>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Menu">☰</button>
+
+    <nav class="main-nav" id="mainNav">
+      <a href="#home" class="nav-link active">Beranda</a>
+      <a href="#company" class="nav-link">Perusahaan</a>
+      <a href="#daily" class="nav-link">Daily Activity</a>
+      <a href="#gallery" class="nav-link">Dokumentasi</a>
+      <a href="#about" class="nav-link">Tentang Kami</a>
+    </nav>
+
+    <button class="theme-toggle" id="themeToggle" aria-label="Ubah tema">☾</button>
+  </header>
+
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero section" id="home">
+
+      <div class="hero-copy">
+
+        <span class="eyebrow">
+          <span class="dot"></span>
+          INTERNSHIP REPORT · 2026
+        </span>
+
+        <h1>
+          Learning, growing
+          <br>
+          <em>& creating memories.</em>
+        </h1>
+
+        <p class="hero-text">
+          Setiap pengalaman adalah bagian dari perjalanan.
+          Mengenal dunia kerja, mengembangkan keterampilan,
+          dan mendapatkan pengalaman berharga di PT Megayasa
+          Teknologi Indonesia.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#daily" class="btn btn-dark">
+            Jelajahi kegiatan ↗
+          </a>
+
+          <a href="#about" class="text-link">
+            Kenali tim kami
+          </a>
+        </div>
+
+        <div class="hero-meta">
+
+          <div>
+            <strong>01 OCT — 30 NOV</strong>
+            <small>Periode magang</small>
+          </div>
+
+          <div>
+            <strong>XI RPL</strong>
+            <small>SMKN 20 Jakarta</small>
+          </div>
+
+          <div>
+            <strong>02 STUDENTS</strong>
+            <small>Zianka & Debby</small>
+          </div>
+
+        </div>
+      </div>
+
+
+      <!-- HERO OFFICE ILLUSTRATION -->
+      <div class="hero-art">
+
+        <div class="art-card">
+          <span>INTERNSHIP<br>JOURNEY</span>
+          <b>2026</b>
+        </div>
+
+        <div class="art-photo">
+
+          <svg class="office-art" viewBox="0 0 600 700" xmlns="http://www.w3.org/2000/svg" role="img"
+            aria-label="Ilustrasi gedung kantor modern">
+
+            <defs>
+              <linearGradient id="building" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#dce9e5" />
+                <stop offset="100%" stop-color="#83aaa9" />
+              </linearGradient>
+              <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#b9dfe0" />
+                <stop offset="100%" stop-color="#245c72" />
+              </linearGradient>
+              <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#91c8e9" />
+                <stop offset="100%" stop-color="#e6f1e9" />
+              </linearGradient>
+            </defs>
+
+            <rect width="600" height="700" fill="url(#sky)" />
+
+            <circle cx="475" cy="100" r="55" fill="#fff5ce" opacity=".8" />
+
+            <path d="M0 440 L90 390 L160 450 L240 365 L330 440 L420 350 L600 440 V700 H0Z" fill="#aec8a7"
+              opacity=".65" />
+
+            <!-- Office building -->
+            <path d="M65 195 L515 115 L560 575 L65 640 Z" fill="url(#building)" stroke="#edf4f1" stroke-width="9" />
+
+            <path d="M95 222 L485 155 L525 560 L95 610 Z" fill="url(#glass)" />
+
+            <!-- Windows -->
+            <g stroke="#dcebe7" stroke-width="9" opacity=".95">
+              <path d="M100 310 L500 240" />
+              <path d="M105 410 L510 345" />
+              <path d="M110 510 L520 450" />
+              <path d="M205 205 L215 595" />
+              <path d="M315 185 L325 580" />
+              <path d="M420 165 L435 565" />
+            </g>
+
+            <g fill="#ffffff" opacity=".2">
+              <path d="M115 235 L185 222 L185 294 L115 307Z" />
+              <path d="M225 215 L300 202 L300 278 L225 290Z" />
+              <path d="M340 195 L405 184 L405 260 L340 272Z" />
+            </g>
+
+            <!-- Entrance -->
+            <path d="M245 485 L385 460 L395 610 L245 632Z" fill="#163f55" />
+            <path d="M270 500 L315 493 L320 622 L275 629Z" fill="#9bd0d2" />
+            <path d="M330 490 L365 484 L375 615 L340 620Z" fill="#b3dcdb" />
+
+            <!-- Trees -->
+            <g fill="#4c876d">
+              <ellipse cx="65" cy="495" rx="85" ry="125" />
+              <ellipse cx="535" cy="490" rx="75" ry="110" />
+            </g>
+            <g fill="#80ae82">
+              <circle cx="35" cy="390" r="58" />
+              <circle cx="95" cy="425" r="68" />
+              <circle cx="555" cy="390" r="65" />
+            </g>
+
+            <path d="M0 640 Q200 600 400 640 T600 620 V700 H0Z" fill="#477a62" />
+
+            <path d="M0 680 Q250 635 600 675" fill="none" stroke="#d5e5c9" stroke-width="7" />
+
+          </svg>
+
+          <div class="photo-overlay">
+            A journey of
+            <br>
+            <i>new experiences.</i>
+          </div>
+
+        </div>
+
+        <div class="floating-note">
+          <span>✳</span>
+          <div>
+            <b>Small steps,</b>
+            <small>meaningful progress.</small>
+          </div>
+        </div>
+
+        <div class="leaf leaf-one"></div>
+        <div class="leaf leaf-two"></div>
+
+      </div>
+    </section>
+
+
+    <!-- INTRO -->
+    <section class="intro-strip">
+      SMKN 20 JAKARTA
+      <span>✳</span>
+      REKAYASA PERANGKAT LUNAK
+      <span>✳</span>
+      PT MEGAYASA TEKNOLOGI INDONESIA
+    </section>
+
+
+    <!-- COMPANY -->
+    <section class="section company-section" id="company">
+
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">01 / COMPANY PROFILE</span>
+          <h2>Mengenal tempat<br><em>kami belajar.</em></h2>
+        </div>
+
+        <p>
+          Tempat kami mendapatkan pengalaman kerja,
+          belajar berkolaborasi, dan memahami proses
+          administrasi serta lingkungan profesional.
+        </p>
+      </div>
+
+
+      <div class="company-grid">
+
+        <div class="company-logo-card">
+
+          <img class="company-logo-image" src="assets/mtech-logo.png" alt="Logo M-Tech"
+            onerror="this.hidden=true;this.nextElementSibling.hidden=false">
+
+          <div class="logo-fallback company-fallback" hidden>
+            <b><i>M</i>-Tech</b>
+          </div>
+
+          <h3>PT MEGAYASA</h3>
+          <span>TEKNOLOGI INDONESIA</span>
+          <small>COMPANY IDENTITY</small>
+
+          <a href="https://www.m-tech.co.id/" target="_blank" rel="noopener">
+            Kunjungi website resmi ↗
+          </a>
+
+        </div>
+
+
+        <div class="company-info">
+
+          <span class="tag">PROFIL PERUSAHAAN</span>
+
+          <h3>PT Megayasa Teknologi Indonesia</h3>
+
+          <p>
+            PT Megayasa Teknologi Indonesia bergerak di bidang
+            integrasi sistem dan solusi telekomunikasi.
+            Perusahaan menyediakan layanan yang mencakup
+            perancangan sistem, konsultasi, pengadaan,
+            engineering, instalasi, commissioning,
+            hingga pemeliharaan.
+          </p>
+
+          <div class="info-list">
+
+            <div>
+              <span>Alamat</span>
+              <b>Graha Kirana Lt. 7 Suite 705, Jl. Yos Sudarso No. 88, Jakarta Utara 14350</b>
+            </div>
+
+            <div>
+              <span>Bidang usaha</span>
+              <b>Telecommunication System Integrator & Distribution</b>
+            </div>
+
+            <div>
+              <span>Website</span>
+              <b>
+                <a href="https://www.m-tech.co.id/" target="_blank" rel="noopener">
+                  www.m-tech.co.id ↗
+                </a>
+              </b>
+            </div>
+
+          </div>
+
+        </div>
+      </div>
+
+
+      <div class="company-bottom">
+
+        <article>
+          <span class="mini-icon">01</span>
+          <h4>Sejarah singkat</h4>
+          <p>
+            Informasi profil perusahaan menyebutkan pengalaman
+            sebagai system integrator proyek telekomunikasi
+            sejak tahun 2006.
+          </p>
+        </article>
+
+        <article>
+          <span class="mini-icon">02</span>
+          <h4>Visi</h4>
+          <p>
+            Menjadi perusahaan integrator sistem telekomunikasi
+            dan distribusi yang paling dipercaya di kawasan regional.
+          </p>
+        </article>
+
+        <article>
+          <span class="mini-icon">03</span>
+          <h4>Misi</h4>
+          <p>
+            Menyediakan solusi sistem telekomunikasi terbaik
+            melalui dedikasi dan keunggulan layanan.
+          </p>
+        </article>
+
+      </div>
+
+    </section>
+
+
+    <!-- DAILY ACTIVITY -->
+    <section class="daily-section" id="daily">
+
+      <div class="section section-inner">
+
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">02 / DAILY ACTIVITY</span>
+            <h2>Every day is a<br><em>new lesson.</em></h2>
+          </div>
+
+          <p>
+            Catatan kegiatan harian selama melaksanakan
+            Praktik Kerja Lapangan. Gunakan pencarian
+            untuk menemukan aktivitas tertentu.
+          </p>
+        </div>
+
+
+        <div class="stats-row">
+
+          <div class="stat-card">
+            <strong id="entryCount">20</strong>
+            <span>Hari kegiatan</span>
+          </div>
+
+          <div class="stat-card">
+            <strong>02</strong>
+            <span>Peserta magang</span>
+          </div>
+
+          <div class="stat-card">
+            <strong>02</strong>
+            <span>Bulan kegiatan</span>
+          </div>
+
+        </div>
+
+
+        <div class="activity-toolbar">
+
+          <label class="search-box">
+            <span>⌕</span>
+            <input id="searchInput" type="search" placeholder="Cari kegiatan, nama, divisi, tanggal...">
+          </label>
+
+          <select id="monthFilter" aria-label="Filter tanggal">
+            <option value="all">Semua tanggal</option>
+            <option value="2026-10">Oktober 2026</option>
+          </select>
+
+          <select id="studentFilter" aria-label="Filter siswa">
+            <option value="all">Semua siswa</option>
+            <option value="Debby">Debby</option>
+            <option value="Zianka">Zianka</option>
+          </select>
+
+        </div>
+
+        <p class="search-result-count" id="searchResultCount" aria-live="polite">
+          20 hari ditemukan
+        </p>
+
+        <div class="activity-list" id="activityList"></div>
+
+        <div class="empty-state" id="emptyState" hidden>
+          <span>✳</span>
+          <h3>Belum ada catatan di bagian ini.</h3>
+          <p>Coba kata kunci lain atau ubah filter pencarian.</p>
+        </div>
+
+        <p class="data-note">
+          Daily Activity menampilkan 20 hari kegiatan berdasarkan
+          data laporan magang.
+        </p>
+
+      </div>
+    </section>
+
+
+    <!-- DOCUMENTATION -->
+    <section class="section gallery-section" id="gallery">
+
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">03 / DOCUMENTATION</span>
+          <h2>Moments we<br><em>want to remember.</em></h2>
+        </div>
+
+        <p>
+          Dokumentasi menjadi bukti proses belajar dan kegiatan
+          selama magang. Klik foto untuk melihat ukuran lebih besar.
+        </p>
+      </div>
+
+
+      <div class="gallery-grid" id="galleryGrid">
+
+        <button class="gallery-item gallery-large" data-image="assets/dokumentasi-1.jpeg">
+          <img src="assets/dokumentasi-1.jpeg" alt="Dokumentasi kegiatan pertama">
+          <span>01 · Aktivitas administrasi</span>
+        </button>
+
+        <button class="gallery-item" data-image="assets/dokumentasi-2.jpeg">
+          <img src="assets/dokumentasi-2.jpeg" alt="Dokumentasi kegiatan kedua">
+          <span>02 · Pengarsipan dokumen</span>
+        </button>
+
+        <button class="gallery-item" data-image="assets/dokumentasi-3.jpeg">
+          <img src="assets/dokumentasi-3.jpeg" alt="Dokumentasi kegiatan ketiga">
+          <span>03 · Pengolahan data</span>
+        </button>
+
+        <button class="gallery-item" data-image="assets/dokumentasi-4.jpeg">
+          <img src="assets/dokumentasi-4.jpeg" alt="Dokumentasi kegiatan keempat">
+          <span>04 · Pekerjaan dokumen</span>
+        </button>
+
+        <button class="gallery-item" data-image="assets/dokumentasi-5.jpeg">
+          <img src="assets/dokumentasi-5.jpeg" alt="Dokumentasi kegiatan keempat">
+          <span>05 · Bikin ROF</span>
+        </button>
+
+        <button class="gallery-item" data-image="assets/dokumentasi-6.jpeg">
+          <img src="assets/dokumentasi-6.jpeg" alt="Dokumentasi kegiatan keempat">
+          <span>06 · Pekerjaan dokumen</span>
+        </button>
+
+        <button class="gallery-item" data-image="assets/dokumentasi-7.jpeg">
+          <img src="assets/dokumentasi-7.jpeg" alt="Dokumentasi kegiatan keempat">
+          <span>07 · Pekerjaan dokumen</span>
+        </button>
+
+        <button class="gallery-item" data-image="assets/dokumentasi-8.jpeg">
+          <img src="assets/dokumentasi-8.jpeg" alt="Dokumentasi kegiatan keempat">
+          <span>04 · List Barang Pindahan</span>
+        </button>
+
+      </div>
+
+
+      <div class="video-heading">
+        <div>
+          <span class="eyebrow">MOVING MEMORIES</span>
+          <h3>Video dokumentasi</h3>
+        </div>
+        <span class="tag">INTERNSHIP RECAP</span>
+      </div>
+
+      <div class="video-wrap">
+        <video controls preload="metadata" poster="assets/dokumentasi-1.jpeg">
+          <source src="assets/video-magang.mp4" type="video/mp4">
+          Browser kamu belum mendukung pemutar video.
+        </video>
+      </div>
+
+      <p class="data-note">
+        Video dokumentasi dapat diputar langsung melalui pemutar video.
+      </p>
+
+    </section>
+
+
+    <!-- ABOUT -->
+    <section class="about-section" id="about">
+
+      <div class="section section-inner">
+
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">04 / ABOUT US</span>
+            <h2>Two learners,<br><em>one journey.</em></h2>
+          </div>
+
+          <p>
+            Kami adalah siswi kelas XI RPL SMKN 20 Jakarta
+            yang mendapatkan kesempatan untuk belajar
+            langsung di lingkungan industri.
+          </p>
+        </div>
+
+
+        <div class="people-grid">
+
+          <article class="person-card">
+
+            <div class="avatar avatar-debby">D<span>✳</span></div>
+
+            <div class="person-content">
+              <span class="tag">STUDENT · 01</span>
+              <h3>Debby</h3>
+
+              <p>
+                Berfokus pada kegiatan administrasi dokumen,
+                pemindaian berkas, penginputan data,
+                serta pengelolaan arsip.
+              </p>
+
+              <div class="skill-tags">
+                <span>Document Scanning</span>
+                <span>Microsoft Excel</span>
+                <span>Filing</span>
+                <span>Data Entry</span>
+              </div>
+            </div>
+
+          </article>
+
+
+          <article class="person-card">
+
+            <div class="avatar avatar-zianka">Z<span>✳</span></div>
+
+            <div class="person-content">
+              <span class="tag">STUDENT · 02</span>
+              <h3>Zianka</h3>
+
+              <p>
+                Berfokus pada pencatatan daily report,
+                pembaruan data, pendataan kontainer,
+                dan penataan dokumen.
+              </p>
+
+              <div class="skill-tags">
+                <span>Microsoft Excel</span>
+                <span>Data Management</span>
+                <span>Filing</span>
+                <span>Document Control</span>
+              </div>
+            </div>
+
+          </article>
+
+        </div>
+
+
+        <div class="learning-card">
+
+          <span class="eyebrow">WHAT WE LEARNED</span>
+
+          <h3>Skills beyond the classroom.</h3>
+
+          <div class="learning-points">
+            <span>01 · Ketelitian mengelola dokumen</span>
+            <span>02 · Penggunaan Microsoft Excel</span>
+            <span>03 · Komunikasi dan kerja sama</span>
+            <span>04 · Disiplin dan tanggung jawab</span>
+          </div>
+
+        </div>
+
+        <p class="profile-note">
+          Website ini tidak menggunakan foto profil.
+        </p>
+
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+
+    <a class="brand footer-brand" href="#home">
+      <img class="brand-logo" src="assets/mtech-logo.png" alt="M-Tech Logo">
+      <span>
+        <strong>INTERNSHIP JOURNEY</strong>
+        <small>ZIANKA & DEBBY · 2026</small>
+      </span>
+    </a>
+
+    <p>Made with care · SMKN 20 Jakarta · XI RPL</p>
+
+    <a href="#top" class="footer-top">Back to top ↑</a>
+
+  </footer>
+
+
+  <button id="backToTop" class="back-top" aria-label="Kembali ke atas">↑</button>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button id="closeLightbox" aria-label="Tutup">×</button>
+    <img id="lightboxImage" src="" alt="Dokumentasi ukuran besar">
+  </div>
+
+
+  <!-- KEEP EXISTING JAVASCRIPT -->
+  <script src="data/activities.js"></script>
+  <script src="script.js"></script>
+
+</body>
+
+</html>
